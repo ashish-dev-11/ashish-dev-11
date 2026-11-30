@@ -1,16 +1,33 @@
-## Hi there 👋
 
-<!--
-**ashish-dev-11/ashish-dev-11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+#  Somewhere Between Logic and Imagination...
+#  You'll Find Ashish Building Something.
 
-Here are some ideas to get you started:
+#  B.Tech Computer Science Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+-  Currently pursuing B.Tech in Computer Science.
+-  Learning Java, C Programming and DSA.
+-  Interested in Software Development.
+-  Working on improving my coding skills every day.
+-  Goal: Become a skilled Software Developer.
+
+#  Languages I'm Learning
+
+- C
+- C++
+- Java
+- HTML
+- CSS
+
+#  Currently Working On
+
+- C++ programing 
+- Java Programming
+- Data Structures and Algorithms
+- Problem Solving
+
+#  Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/ashish-kumar-singh-07430242b/
+
+
+ Thanks for visiting my profile!
